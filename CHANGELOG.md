@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.0.2](https://github.com/discue/terraform-provider-discue/compare/v1.0.1...v1.0.2) (2026-12-28)
+
+
+### Bug Fixes
+
+* restore workflow body and trigger on main, release branches, and PRs to main [skip ci] ([4977c7a](https://github.com/discue/terraform-provider-discue/commit/4977c7af81bd42f496cb0ac5e6b31f4d87aceff5))
+* restore workflow body and trigger on main, release branches, and PRs to main [skip ci] ([ff50449](https://github.com/discue/terraform-provider-discue/commit/ff50449941cde3e5f7494d6a7fcc4aae53dff4c5))
+
+
+### Miscellaneous Chores
+
+* **deps:** bump actions/setup-go from 6.4.0 to 7.1.0 ([b5c064b](https://github.com/discue/terraform-provider-discue/commit/b5c064be2fbbf9d96690160df97cedacbfb63286))
+* **deps:** bump actions/setup-go from 6.4.0 to 7.1.0 ([43c473e](https://github.com/discue/terraform-provider-discue/commit/43c473ec96484d3b4105dc07c5c3fe448a58f425))
+* **deps:** bump crazy-max/ghaction-import-gpg from 7.0.0 to 7.1.0 ([e2fec84](https://github.com/discue/terraform-provider-discue/commit/e2fec84395b4a7cff1e2db18cc6117bf5e7af401))
+* **deps:** bump crazy-max/ghaction-import-gpg from 7.0.0 to 7.1.0 ([0b03ad9](https://github.com/discue/terraform-provider-discue/commit/0b03ad9cba0ee8c10fcfe53bc066527552da159d))
+* **deps:** bump golangci/golangci-lint-action from 9.2.0 to 10.0.0 ([393fb09](https://github.com/discue/terraform-provider-discue/commit/393fb09ed6b1edf7eaec1b8b0b1778a7db9145e5))
+* **deps:** bump golangci/golangci-lint-action from 9.2.0 to 10.0.0 ([fb53298](https://github.com/discue/terraform-provider-discue/commit/fb532989f74cdee9bb1e6e1a6d669aaa5485d190))
+
 ## [1.0.1](https://github.com/discue/terraform-provider-discue/compare/v1.0.0...v1.0.1) (2026-10-22)
 
 
